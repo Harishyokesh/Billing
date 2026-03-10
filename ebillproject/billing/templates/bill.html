@@ -1,0 +1,11 @@
+<h2>Generate Electronic Bill</h2>
+
+<form method="post">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button type="submit">Generate Bill</button>
+
+</form>
